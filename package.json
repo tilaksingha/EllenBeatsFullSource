@@ -1,0 +1,23 @@
+{
+  "name": "ellen-beats",
+  "version": "1.0.0",
+  "description": "Advanced Discord Music Bot - Ellen Beats",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "@discordjs/voice": "^0.17.0",
+    "mongoose": "^8.6.1",
+    "shoukaku": "^5.0.2",
+    "erela.js": "^2.4.0",
+    "youtube-sr": "^4.1.5",
+    "dotenv": "^16.4.5",
+    "chalk": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
